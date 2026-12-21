@@ -23,7 +23,7 @@ Keep the checker visible throughout the attempt. After the last split, **stay on
 
 1. Right-click LiveSplit, choose **Copy GSC status** and paste the entire result into a text file.
 2. Right-click LiveSplit again and choose **Open GSC logs**. Save the matching UTC timestamp and map log alongside your video. If you already left the map, use the saved log. The clipboard action reports current status.
-3. If a moderator asks, use **Export GSC SHA-256 manifest** with the game still loaded. Review files for personal information before sharing them privately with the reviewer.
+3. If a moderator or person asks for integerity of run, use **Export GSC SHA-256 manifest** ,(which can be found in the control option of livesplit) with the game still loaded. Review files for personal information before sharing them privately with the reviewer.
 
 If you cannot find these menu actions, check that **IW GSC Checksums** is in the active layout. Logging is enabled by default under `Documents\IW-GSC-Checksums`.
 
