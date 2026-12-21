@@ -1,5 +1,5 @@
 # Infinite Warfare Zombies • LiveSplit EE Autosplitter
-
+**This is still an early prototype, if you face any issues contant me on discord username: rasssperz**
 Time Zombies Easter egg runs on steam with auto splitters for easter egg steps. The autosplitter watches quest progress and advances LiveSplit as you play. The **IW GSC Checksums** component displays a separate integrity status check.
 
 **Playtest build v1.0.0** · Windows · LiveSplit 1.8.33 · Solo or co-op host
@@ -15,21 +15,6 @@ Time Zombies Easter egg runs on steam with auto splitters for easter egg steps. 
 5. In **Edit Layout → + → Information**, add **IW GSC Checksums** once. Make sure its status is visible on your recording. The ASL handles timing and the separate checker handles verification. Loading the ASL alone leaves the checker off.
 6. Compare against **Game Time**, save your layout and start a fresh map. The script starts the timer automatically. It includes the existing −7.65 second offset, so leave the split file offset at zero.
 
-## Included routes
-
-| Map | Default segments in order |
-| --- | --- |
-| The Beast from Beyond | Green X circle → Bridge placed → Rhino arena entry |
-| Shaolin Shuffle | Symbols → Phone → Word solved → Missing Reel TP → Boss entry → Boss end / outro |
-| Attack of the Radioactive Thing | Beach down and return to spawn → Freezer → Zombie head → Garage door → Boss entry → Crog-Zilla defeated |
-
-**Beast** splits when the pressure plates turn green, when the bridge opens after the final placement animation and when the players enter the arena. The earlier fight trigger is a separate optional split.
-
-**Shaolin** splits on solving the word in the same round. Start the reader before the puzzle begins. The last split marks fight completion just before the outro.
-
-**Attack** tracks the environmental down through wave end and the same player's return to play. It infers the teleport from game state. A similar environmental down elsewhere can also count. The bomb teleport is a different option.
-
-Spaceland, Rave and additional milestones remain selectable. If you customise a route, match your segment count and order to your enabled options.
 
 ## Recording and submitting a run
 
@@ -58,7 +43,8 @@ A local checker provides supporting evidence. A copied report can be edited and 
 
 ## Testing and feedback
 
-The ASL compiled and loaded in LiveSplit 1.8.33. Offline route tests and checker compatibility tests passed. **Positive timings still need in-game validation.** Try a practice run first. For timing issues, report the map, scene, solo or host, enabled split and a short clip spanning the event. Keep raw diagnostic captures and suspected integrity issues out of public issues.
+The ASL compiled and loaded in LiveSplit 1.8.33. Offline route tests and checker compatibility tests passed, with gameplay testing also validated to an extent
+
 
 ## Credits
 
