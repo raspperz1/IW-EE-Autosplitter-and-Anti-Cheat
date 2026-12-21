@@ -12,7 +12,7 @@ Time Zombies Easter egg runs on steam with auto splitters for easter egg steps. 
 1. Extract the ZIP, close LiveSplit and back up your layout.
 2. Copy **both** DLLs from `Components` into the `Components` folder beside `LiveSplit.exe`.
 3. Open LiveSplit. Choose **Open Splits → From File** and load a template from `Splits`. Save a copy for your own attempts.
-4. In **Edit Layout → + → Control → Scriptable Auto Splitter**, select `IW-Zombies-EE-Routes.asl`. Use one active autosplitter. Check saved options against the route below.
+4. In **Edit Layout → + → Control → Scriptable Auto Splitter**, select `IW-Zombies-EE-Routes.asl`. Use one active autosplitter. Check marked options with ones alligning with your splits.
 5. In **Edit Layout → + → Information**, add **IW GSC Checksums** once. Make sure its status is visible on your recording. The ASL handles timing and the separate checker handles verification. Loading the ASL alone leaves the checker off.
 6. Compare against **Game Time**, save your layout and start a fresh map. The script starts the timer automatically. It includes the existing −7.65 second offset, so leave the split file offset at zero.
 
