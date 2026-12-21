@@ -1,5 +1,6 @@
 # Infinite Warfare Zombies • LiveSplit EE Autosplitter
 **This is still an early prototype, if you face any issues contant me on discord username: rasssperz**
+
 Time Zombies Easter egg runs on steam with auto splitters for easter egg steps. The autosplitter watches quest progress and advances LiveSplit as you play. The **IW GSC Checksums** component displays a separate integrity status check.
 
 **Playtest build v1.0.0** · Windows · LiveSplit 1.8.33 · Solo or co-op host
