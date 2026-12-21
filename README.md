@@ -1,6 +1,6 @@
 # Infinite Warfare Zombies • LiveSplit EE Autosplitter
 
-Time Zombies Easter egg runs on the Steam version of Call of Duty: Infinite Warfare. The autosplitter watches quest progress and advances LiveSplit as you play. The **IW GSC Checksums** component displays a separate integrity status for your recording.
+Time Zombies Easter egg runs on steam with auto splitters for easter egg steps. The autosplitter watches quest progress and advances LiveSplit as you play. The **IW GSC Checksums** component displays a separate integrity status check.
 
 **Playtest build v1.0.0** · Windows · LiveSplit 1.8.33 · Solo or co-op host
 
